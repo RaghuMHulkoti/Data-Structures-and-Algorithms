@@ -8,8 +8,7 @@ class Solution {
             if (arr[mid] < arr[mid + 1]) {
                 low = mid + 1;
             } else {
-                                peak = mid;
-
+                peak = mid;
                 high = mid - 1;
             }
         }
