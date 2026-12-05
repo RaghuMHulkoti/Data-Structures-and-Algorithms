@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0020-valid-parentheses) |
 | [0383-ransom-note](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0387-first-unique-character-in-a-string) |
+| [0409-longest-palindrome](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0409-longest-palindrome) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1189-maximum-number-of-balloons](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/1189-maximum-number-of-balloons) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0383-ransom-note](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0387-first-unique-character-in-a-string) |
+| [0409-longest-palindrome](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0409-longest-palindrome) |
 | [0523-continuous-subarray-sum](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0560-subarray-sum-equals-k) |
@@ -181,4 +183,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0387-first-unique-character-in-a-string) |
+## Greedy
+|  |
+| ------- |
+| [0409-longest-palindrome](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0409-longest-palindrome) |
 <!---LeetCode Topics End-->
