@@ -1,0 +1,31 @@
+class Solution {
+    public int longestPalindrome(String s) {
+
+        HashMap<Character, Integer> map = new HashMap<>();
+
+        for (char ch : s.toCharArray()) {
+            map.put(ch, map.getOrDefault(ch, 0) + 1);
+        }
+
+        int length = 0;
+        boolean hasOdd = false;
+
+        for (Map.Entry<Character, Integer> entry : map.entrySet()) {
+
+            int freq = entry.getValue();
+
+            if (freq % 2 == 0) {
+                length += freq;
+            } else {
+                length += freq - 1;
+                hasOdd = true;
+            }
+        }
+
+        if (hasOdd) {
+            length++;
+        }
+
+        return length;
+    }
+}
