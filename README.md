@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0523-continuous-subarray-sum](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0560-subarray-sum-equals-k) |
+| [0704-binary-search](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0739-daily-temperatures) |
 | [0904-fruit-into-baskets](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0930-binary-subarrays-with-sum) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0209-minimum-size-subarray-sum) |
+| [0704-binary-search](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0704-binary-search) |
 ## Prefix Sum
 |  |
 | ------- |
