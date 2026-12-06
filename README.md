@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0057-insert-interval) |
 | [0152-maximum-product-subarray](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0152-maximum-product-subarray) |
+| [0162-find-peak-element](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0209-minimum-size-subarray-sum) |
 | [0303-range-sum-query-immutable](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0303-range-sum-query-immutable) |
 | [0523-continuous-subarray-sum](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0523-continuous-subarray-sum) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0162-find-peak-element](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0209-minimum-size-subarray-sum) |
 | [0704-binary-search](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/RaghuMHulkoti/Data-Structures-and-Algorithms/tree/master/0852-peak-index-in-a-mountain-array) |
